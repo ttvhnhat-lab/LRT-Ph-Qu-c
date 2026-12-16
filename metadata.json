@@ -1,0 +1,6 @@
+{
+  "name": "LRT Phú Quốc — Diện mạo mới hướng tới APEC 2027",
+  "description": "Chuyên trang tương tác cận cảnh tuyến tàu điện nhẹ gần 9.000 tỷ đồng dọc trục ĐT.975 kết nối Sân bay quốc tế Phú Quốc và Trung tâm Hội nghị - Triển lãm APEC 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
